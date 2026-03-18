@@ -322,7 +322,7 @@ function ApartmentForm({ existing, onSuccess, onCancel }: FormProps) {
         </h3>
         <div className="grid grid-cols-2 gap-3">
           <div className="space-y-1.5">
-            <Label>Contact Name *</Label>
+            <Label>Contact Name * </Label>
             <Input placeholder="John Doe" value={contactName}
               onChange={(e) => setContactName(e.target.value)} />
           </div>
